@@ -1,9 +1,13 @@
-﻿namespace HalogenWindowBackend;
+﻿using HalogenTexture;
+
+namespace HalogenWindowBackend;
 
 public interface IWindowBackend
 {
-    public int Width { get; }
-    public int Height { get; }
+    public uint Width { get; }
+    public uint Height { get; }
     public string Title { get; }
-    public bool IsOpen { get; }
+    public bool IsOpen { get; set; }
+
+    public void Draw(ITexture texture);
 }
