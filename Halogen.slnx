@@ -1,4 +1,8 @@
 <Solution>
   <Project Path="BasicExample/BasicExample.csproj" />
+  <Project Path="HalogenColour/HalogenColour.csproj" />
+  <Project Path="HalogenTexture/HalogenTexture.csproj" />
+  <Project Path="HalogenWindow/HalogenWindow.csproj" />
   <Project Path="HalogenWindowBackend/HalogenWindowBackend.csproj" />
+  <Project Path="HalogenWindowMinifb/HalogenWindowMinifb.csproj" />
 </Solution>

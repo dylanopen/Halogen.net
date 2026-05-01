@@ -7,4 +7,11 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+        <ProjectReference Include="..\HalogenColour\HalogenColour.csproj" />
+        <ProjectReference Include="..\HalogenWindowMinifb\HalogenWindowMinifb.csproj" />
+        <ProjectReference Include="..\HalogenWindow\HalogenWindow.csproj" />
+        <ProjectReference Include="..\HalogenTexture\HalogenTexture.csproj" />
+    </ItemGroup>
+
 </Project>
